@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="tests.DepositTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-09-07T16:11:43" hostname="DESKTOP-JK9PTCT" time="1.793">
+  <properties/>
+  <testcase name="testDeposit" classname="tests.DepositTest" time="1.793"/>
+  <system-out><![CDATA[=== Mulai Setup Test ===
+Klik tombol Customer Login
+Pilih nama customer: Harry Potter
+Klik tombol Login
+Klik menu Deposit
+Input jumlah deposit: 500
+Klik tombol Deposit submit
+Verifikasi pesan sukses deposit
+Verifikasi balance sesuai dengan deposit
+=== Test Selesai: Deposit berhasil ===
+]]></system-out>
+  <system-err><![CDATA[Sept 07, 2025 11:11:42 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 140
+Sept 07, 2025 11:11:42 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 140.0.7339.80. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+</testsuite>
